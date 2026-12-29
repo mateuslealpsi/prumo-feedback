@@ -7,7 +7,8 @@ devolutivas, 1:1, PDI e mentor). Faz parte da família Prumo, mas é outro proje
 **Leia o `LEIA-ME.md`**: endereços, publicação, pastas e configuração.
 
 - Código em `src/`; `python3 src/build_web.py` gera `web/index.html` (o publicado). Push na `main` publica pelo GitHub Pages.
-- Supabase: projeto `prumo-lider` (não é o mesmo do app Prumo). Funções `ai` (Gemini, Groq de reserva) e `live-token`.
+- Supabase: projeto `prumo-lider` (não é o mesmo do app Prumo), desde 29/12 na conta **mateuslealpsi@gmail.com** (transferido;
+  mesmo endereço e chaves). O conector do Claude pode estar ligado na conta antiga: para mexer no banco, conecte a nova. Funções `ai` (Gemini, Groq de reserva) e `live-token`.
 - No plano gratuito do Gemini, use só casos fictícios nos testes.
 
 ## Decisões e recursos recentes
@@ -44,5 +45,4 @@ O Mateus usa mais de uma conta do Claude. As conversas não passam de uma conta 
 
 ## Pendências
 
-- Supabase grátis: só 2 projetos ativos na conta (Prumo app, prumo-lider, nuance). Em 29/12 o prumo-lider estava pausado
-  por inatividade; o Mateus autorizou pausar o **Nuance** para reativá-lo. Para o Nuance voltar, pausar outro ou assinar o Pro.
+- (nenhuma registrada)
