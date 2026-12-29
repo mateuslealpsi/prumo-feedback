@@ -43,4 +43,5 @@ O Mateus usa mais de uma conta do Claude. As conversas não passam de uma conta 
 
 ## Pendências
 
-- (nenhuma registrada)
+- Supabase grátis: só 2 projetos ativos na conta (Prumo app, prumo-lider, nuance). Em 29/12 o prumo-lider estava pausado
+  por inatividade; o Mateus autorizou pausar o **Nuance** para reativá-lo. Para o Nuance voltar, pausar outro ou assinar o Pro.
